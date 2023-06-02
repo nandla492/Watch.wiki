@@ -47,4 +47,4 @@ setInterval(getTime, 1000);
 
 getTime();
 </script>
-This code is made by theprayertimings.com which will show you time at your desired location.
+This code is made by [theprayertimings.com](https://theprayertimings.com/rawalpindi-prayer-times/) which will show you time at your desired location.
